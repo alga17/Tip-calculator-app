@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip calculator app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <div class="center-container">
+
+        <span class="service-name">SPLI<br>TTER</span>
+
+        <div class="card">
+
+            <div class="input-block">
+                <div class="input-bill">
+                    <span class="name-bill">Bill</span>
+                    <input type="number" name="bill" class="bill" placeholder="0">
+                </div>
+
+                <span class="select-text">Select Tip %</span>
+
+                <div class="elements">
+                    <div class="element element-5">5%</div>
+                    <div class="element element-10">10%</div>
+                    <div class="element element-15">15%</div>
+                    <div class="element element-25">25%</div>
+                    <div class="element element-50">50%</div>
+                    <input type="number" class="element element-custom-input" placeholder="Custom">
+                </div>
+                <div class="error">
+                <span class="number-text">Number of People</span>
+                <span class="error-text">Can`t be zero</span>
+                </div>
+                <input type="number" name="people" class="people" placeholder="0" maxlength="4">
+
+            </div>
+
+            <div class="display-block">
+                
+                <div class="tip-amount">
+                    <div class="text-amount">
+                        <span class="tip">Tip Amount</span>
+                        <span  class="person">/ person</span>
+                    </div>
+                    <span class="result-amount">$0.00</span>
+                </div>
+
+                 <div class="total-amount">
+                    <div class="text-amount">
+                        <span class="tip">Total</span>
+                        <span  class="person">/ person</span>
+                    </div>
+                    <span class="result-total">$0.00</span>
+                </div>
+
+                <button type="reset" class="reset">RESET</button>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
